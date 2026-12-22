@@ -248,26 +248,78 @@ An AI-powered resume analysis and career development platform.
 
 ---
 
-### 🌐 [Explore All My Projects](https://hasan123-cs.github.io/)
+## 🧠 Engineering Focus
+
+I'm particularly interested in developing reliable software systems and solving complex engineering challenges involving:
+
+- Backend Architecture & API Design
+- Domain-Driven Design
+- Event-Driven Systems
+- Database Architecture & Optimization
+- Distributed Systems
+- Authentication & Authorization
+- Concurrency & Transaction Management
+- Caching Strategies
+- Software Design Patterns
+- System Performance & Reliability
+- Artificial Intelligence Integration
+- Cloud Computing & Containerization
 
 ---
 
 ## 📚 Currently Learning
 
-- Distributed Systems & Microservices
-- Redis & Distributed Caching
+- Distributed Systems
+- Advanced Backend Architecture
 - Event Sourcing
-- Advanced System Design
-- Microsoft Azure & Cloud Infrastructure
+- Microservices Architecture
+- Advanced Microsoft Azure & Cloud Infrastructure
+- Advanced CI/CD Practices
+- System Design
+- Advanced AI Agent Development
 
 ---
 
-## 📫 Let's Connect
+## 🎓 Education
 
-I'm open to opportunities in Backend Engineering, .NET Development, and Full-Stack Software Development.
+### Lebanese University — Faculty of Sciences
+
+**Bachelor's Degree in Computer Science**
+
+September 2023 – July 2026
+
+---
+
+## 🌍 Languages
+
+| Language | Proficiency |
+|----------|-------------|
+| 🇱🇧 Arabic | Native |
+| 🇬🇧 English | Advanced |
+| 🇫🇷 French | Advanced |
+
+---
+
+## 📫 Connect With Me
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/hasan-jakmara-68b012374)
 - 🌐 [Portfolio](https://hasan123-cs.github.io/)
+- 💻 [GitHub](https://github.com/HASAN123-CS)
 - 📧 [Email](mailto:HassanJakmara123@gmail.com)
 
-⭐ Thanks for visiting my profile!
+---
+
+### 💡 Open to New Opportunities
+
+I'm currently seeking opportunities as a:
+
+- Junior Software Engineer
+- Junior .NET Developer
+- Backend Developer
+- Full-Stack Developer
+
+I'm excited to contribute to meaningful software projects, collaborate with experienced engineering teams, and continue growing as a software engineer.
+
+---
+
+⭐ Thanks for visiting my GitHub profile!

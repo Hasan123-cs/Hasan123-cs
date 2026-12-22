@@ -1,4 +1,4 @@
-# Hi, I'm Hassan Jakmara 👋
+# Hi, I'm Hassan Jakmara 
 
 ### Junior Full-Stack .NET Developer | Software Engineering | Backend Engineering | AI Integration
 
